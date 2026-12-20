@@ -1,0 +1,3 @@
+Вопрос: В какой аудитории собирается клуб orbit?
+Доступный инструмент: lookup_club_room
+Ассистент: {"name": "lookup_club_room", "arguments": {"club_id": "orbit"}}

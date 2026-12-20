@@ -1,0 +1,6 @@
+Вопрос: Где встречается клуб с идентификатором orbit?
+Доступный инструмент: lookup_club_room
+Вызов: lookup_club_room
+Аргументы: {"club_id": "orbit"}
+Результат MCP: {"_meta":{"io.modelcontextprotocol/serverInfo":{"name":"Клубное расписание","version":"0.1.0"}},"content":[{"type":"text","text":"Б-204"}],"structuredContent":{"result":"Б-204"},"isError":false,"resultType":"complete"}
+Ассистент: Б-204.

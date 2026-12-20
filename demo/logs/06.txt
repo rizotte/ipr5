@@ -1,0 +1,3 @@
+Вопрос: Какая аудитория у клуба comet?
+Доступный инструмент: lookup_club_room
+Ассистент: {"name": "lookup_club_room", "arguments": {"club_id": "comet"}}
